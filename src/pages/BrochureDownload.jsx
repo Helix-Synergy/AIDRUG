@@ -65,8 +65,8 @@ const BrochureDownload = () => {
         setStatus({ type: "success", message: res.data.message || "Form submitted successfully. Brochure will now download." }); // <-- CHANGED: Replaced alert with status
         // Trigger brochure download
         const link = document.createElement("a");
-        link.href = "/AIDRUG (1).pdf"; // Make sure this path is correct
-        link.setAttribute("download", "AIDRUG (1).pdf");
+        link.href = "/AIDRUG 2027.pdf"; // Make sure this path is correct
+        link.setAttribute("download", "AIDRUG 2027.pdf");
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
@@ -176,7 +176,7 @@ const BrochureDownload = () => {
         <div className="mt-4">
           <p className="text-gray-500 text-sm">
             Problems with the form? {" "}
-            <a href="/AIDRUG%20(1).pdf" download className="text-one underline font-semibold">
+            <a href="/AIDRUG 2027.pdf" download className="text-one underline font-semibold">
               Download Brochure Directly
             </a>
           </p>

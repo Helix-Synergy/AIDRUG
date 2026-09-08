@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is AIDRUG-2026?",
+    question: "What is AIDRUG-2027?",
     answer:
-      "AIDRUG-2026, officially titled the “AI Drug Discovery Conclave”, is a premier international conference focused on the application of Artificial Intelligence, Machine Learning, and Data Science in drug discovery and development. The conclave brings together pharmaceutical leaders, biotech innovators, AI researchers, clinicians, startups, and policymakers to advance next-generation therapeutics.",
+      "AIDRUG-2027, officially titled the “AI Drug Discovery Conclave”, is a premier international conference focused on the application of Artificial Intelligence, Machine Learning, and Data Science in drug discovery and development. The conclave brings together pharmaceutical leaders, biotech innovators, AI researchers, clinicians, startups, and policymakers to advance next-generation therapeutics.",
   },
   {
-    question: "When and where will AIDRUG-2026 take place?",
+    question: "When and where will AIDRUG-2027 take place?",
     answer:
-      "AIDRUG-2026 will be held on October 22–23, 2026, in Singapore.",
+      "AIDRUG-2027 will be held on Mar 22-23 | 2027, in Singapore.",
   },
   {
-    question: "What are the key highlights of AIDRUG-2026?",
+    question: "What are the key highlights of AIDRUG-2027?",
     answer:
       "Keynote addresses by global pharma and AI leaders, hands-on AI drug discovery workshops, real-world case studies, startup showcases, investor connect sessions, panel discussions, live technology demonstrations, and high-impact networking opportunities.",
   },
   {
-    question: "What topics and tracks are covered at AIDRUG-2026?",
+    question: "What topics and tracks are covered at AIDRUG-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          AIDRUG-2026 Tracks
+          AIDRUG-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final guidelines will be shared upon acceptance.",
   },
   {
-    question: "Who should attend AIDRUG-2026?",
+    question: "Who should attend AIDRUG-2027?",
     answer:
       "Pharmaceutical scientists, biotech professionals, AI & ML researchers, computational biologists, data scientists, clinical researchers, startup founders, investors, CROs, regulatory professionals, and academicians.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "AIDRUG-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "AIDRUG-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",

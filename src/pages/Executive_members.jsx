@@ -29,7 +29,7 @@ const Executive_members = () => {
           Meet Our Distinguished Panel Members
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-Leading global AI scientists, pharmaceutical researchers, and biotech innovators shaping the future of AI-driven drug discovery and precision medicine at AIDRUG-2026
+Leading global AI scientists, pharmaceutical researchers, and biotech innovators shaping the future of AI-driven drug discovery and precision medicine at AIDRUG-2027
         </p>
       </div>
 
