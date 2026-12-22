@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will AIDRUG-2027 take place?",
     answer:
-      "AIDRUG-2027 will be held on Mar 22-23 | 2027, in Singapore.",
+      "AIDRUG-2027 will be held on October 22–23, 2027, in Singapore, Singapore",
   },
   {
     question: "What are the key highlights of AIDRUG-2027?",
